@@ -18,7 +18,7 @@ def root():
     return {"status": "Rental API is running"}
 
 class NegotiatedFees(BaseModel):
-    package: Literal["Gold","Platinum","Diamond"]
+    package: Literal["Gold","Platinum","Diamond","Custom"]
     placement: Literal["percent","rand"]
     management: Literal["percent","rand"]
     renewal: Literal["percent","rand"]
